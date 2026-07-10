@@ -1,0 +1,46 @@
+{
+  "name": "Testimonial",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Client name"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company or organization"
+    },
+    "role": {
+      "type": "string",
+      "description": "Job title or role"
+    },
+    "quote": {
+      "type": "string",
+      "description": "Testimonial quote text"
+    },
+    "rating": {
+      "type": "number",
+      "description": "Rating out of 5",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "product": {
+      "type": "string",
+      "description": "Product used",
+      "enum": [
+        "Maximum Security",
+        "Maximum Security Plus",
+        "Security Suite Pro",
+        "Security Suite Pro Plus"
+      ]
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "name",
+    "quote"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "StoreLocation",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Store or partner name"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Reseller",
+        "Distributor",
+        "Authorized Partner",
+        "Authorized Strategic Partner",
+        "Online"
+      ],
+      "description": "Partner type"
+    },
+    "city": {
+      "type": "string",
+      "description": "City name"
+    },
+    "province": {
+      "type": "string",
+      "description": "Province"
+    },
+    "address": {
+      "type": "string",
+      "description": "Full address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact phone"
+    },
+    "email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "website": {
+      "type": "string",
+      "description": "Website URL"
+    },
+    "whatsapp_url": {
+      "type": "string",
+      "description": "WhatsApp chat link (wa.me URL)"
+    },
+    "lat": {
+      "type": "number",
+      "description": "Latitude"
+    },
+    "lng": {
+      "type": "number",
+      "description": "Longitude"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "name",
+    "city",
+    "type"
+  ]
+}
